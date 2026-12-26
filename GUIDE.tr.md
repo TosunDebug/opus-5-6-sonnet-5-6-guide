@@ -79,7 +79,7 @@ Geri almak için yedekleri geri yükle ve eklediğin dosyaları sil.
 - **Bizim önerimiz:** başlangıç ayarı izin modu belirlemez. **Resmî:** güncel sürümlerde etkileşimli terminal oturumu auto modda başlar; her işlemi kendin onaylamak için `claude --permission-mode manual` kullan. [modes]
 - **Bizim önerimiz:** atılabilir bir konteyner dışında `bypassPermissions` kullanma.
 - **Resmî:** sandbox macOS, Linux ve WSL2'de çalışır, yerel Windows'ta çalışmaz. [sandbox]
-- **Bizim önerimiz:** hook zorla push'u engeller; `git reset --hard`, `git clean -f` ve özyinelemeli zorla silmede sorar. Başka bir metnin veya programın içindeki komutu (`bash -c`, betikler, git takma adları), değişkende tutulan bayrağı, `sudo` veya `env` seçenekleriyle yazılanı ve cmd.exe sözdizimini görmez. Alışılmadık tırnaklama kaçırmaya veya yanlış alarma yol açabilir. Onu güvenlik sınırı değil, erken uyarı say.
+- **Bizim önerimiz:** hook zorla push'u engeller. `git reset --hard`, `git clean -f`, özyinelemeli zorla silme ve uzak dal silmede sorar; çalıştırılabilecek bir heredoc gövdesi veya here-string bunlardan birini içeriyorsa da sorar. Başka bir metnin veya programın içindeki komutu (`bash -c`, betikler, git takma adları), değişkende tutulan komutu veya bayrağı, `sudo`, `env`, `time` ya da `xargs` seçeneklerinden sonrasını ve cmd.exe sözdizimini görmez. Alışılmadık tırnaklama kaçırmaya veya yanlış alarma yol açabilir. Güvenlik sınırı değildir; asıl koruma uzak depodaki dal korumasıdır.
 
 ### Alt ajan hangi modeli alır
 

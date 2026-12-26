@@ -79,7 +79,7 @@ To undo, restore the backups and delete the files you added.
 - **Our advice:** the starter does not set a permission mode. **Official:** interactive terminal sessions start in auto mode by default on current versions; use `claude --permission-mode manual` to approve each action yourself. [modes]
 - **Our advice:** do not use `bypassPermissions` outside a disposable container.
 - **Official:** the sandbox works on macOS, Linux and WSL2, not on native Windows. [sandbox]
-- **Our advice:** the hook blocks force pushes and asks before `git reset --hard`, `git clean -f` and recursive forced deletes. It does not see commands inside another string or program (`bash -c`, scripts, git aliases), flags kept in variables, options given to `sudo` or `env`, or cmd.exe syntax. Unusual quoting can cause a miss or a false alarm. Treat it as a tripwire.
+- **Our advice:** the hook blocks force pushes. It asks before `git reset --hard`, `git clean -f`, recursive forced deletes and remote branch deletes, and when a heredoc body or here-string that may be run holds one of these. It does not see commands inside another string or program (`bash -c`, scripts, git aliases), commands or flags kept in variables, options given to `sudo`, `env`, `time` or `xargs`, or cmd.exe syntax. Unusual quoting can cause a miss or a false alarm. It is not a security boundary; the real protection is branch protection on the remote.
 
 ### Which model a subagent gets
 
