@@ -65,6 +65,10 @@ Ideas, not text, from [avenoxai/opus-sonnet-5-6-rehber](https://github.com/aveno
 
 This guide was prepared with AI assistance.
 
+## Paid companion
+
+[Claude Code Audit](https://tools.webboss.com.tr/tools/claude-code-audit) is a separate paid product. Load your CLAUDE.md, settings.json, subagents and skills. See conflicting rules, dead paths, broad permissions and token cost line by line. Sales are not open yet. This repository stays free under the MIT license.
+
 ## License
 
 [MIT](LICENSE)

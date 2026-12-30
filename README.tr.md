@@ -65,6 +65,10 @@ Metin değil fikir alınanlar: [avenoxai/opus-sonnet-5-6-rehber](https://github.
 
 Bu rehber yapay zekâ yardımıyla hazırlandı.
 
+## Ücretli tamamlayıcı
+
+[Claude Code Audit](https://tools.webboss.com.tr/tr/tools/claude-code-audit) bu projeden ayrı, ücretli bir üründür. CLAUDE.md, settings.json, alt ajan ve beceri dosyalarını yükle. Satış henüz açılmadı. Bu depo ücretsiz ve MIT lisanslı kalır.
+
 ## Lisans
 
 [MIT](LICENSE)
